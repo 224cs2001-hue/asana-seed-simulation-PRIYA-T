@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+output/asana_simulation.sqlite
+.env
+
